@@ -1,0 +1,29 @@
+{
+    "appName": "IndiFly365 Admin - Admin Users API service",
+    "license": "Copyright (C) Skillworks IT - All Rights Reserved. Unauthorized copying of this file, via any medium is strictly prohibited. Proprietary and confidential. Written by Skillworks IT <contact@skillworksit.com>, Jan 2023",
+    "mySalt": "86cf75841318f5137097f2157d9a9ea5",
+    "mySaltLen": 32,
+    "myCity": "Hyderabad",
+    "myState": "Telangana",
+    "myCountry": "India",
+
+    "logName": "INF365AdmUsersLogger",
+    "logFilesPath": "logs/inf365admusers.api.log",
+    "logDtPattern": "YYMMDD",
+    "logFilesLevel": "debug",
+
+    "mobSessionExpireType": "days",
+    "mobSessionExpire": 90,
+    "webSessionExpireType": "days",
+    "webSessionExpire": 3,
+    "otpSessionExpireType": "minutes",
+    "otpSessionExpire": 10,
+
+    "pgcPercent": 3,
+
+    "collAdminUsers": "admn_users",
+    "collAdminUsersClsd": "admn_users_clsd",
+    "collPincodes": "admn_pincodes",
+    "collCustsOffers": "custs_offers",
+    "collCustsOffersClsd": "custs_offers_clsd"
+}
